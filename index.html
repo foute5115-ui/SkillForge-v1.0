@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>SkillForge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>🌳 SkillForge</h1>
+
+    <button id="novaHabilidade">
+        + Nova Habilidade
+    </button>
+
+    <button id="toggleGrid">
+    Grid: ON
+
+    </button>
+
+    <div id="zoomTexto">
+    Zoom: 100%
+    </div>
+
+</header>
+
+
+
+<div id="viewport">
+    
+    <div id="mundo">
+
+        <div id="grid"></div>
+
+
+        <div id="area">
+            <svg id="linhas"></svg>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="painel">
+
+    <button id="fecharPainel">✕</button>
+
+    <h2>Editar Habilidade</h2>
+
+
+    <label>
+        Nome
+    </label>
+
+    <input id="nome">
+
+
+    <label>
+        Descrição
+    </label>
+
+    <textarea id="descricao"></textarea>
+
+
+
+    <label>
+        Tipo
+    </label>
+
+
+    <select id="tipo">
+
+        <option>Ataque</option>
+        <option>Defesa</option>
+        <option>Suporte</option>
+        <option>Passiva</option>
+        <option>Suprema</option>
+
+    </select>
+
+
+
+    <button id="salvar">
+
+        Salvar
+
+    </button>
+
+    <button id="excluir">
+
+    🗑 Excluir
+
+</button>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

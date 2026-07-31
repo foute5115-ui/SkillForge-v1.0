@@ -1,0 +1,239 @@
+body {
+
+    margin: 0;
+
+    background: #111;
+
+    color: white;
+
+    font-family: Arial;
+
+}
+
+
+h1 {
+
+    padding: 20px;
+
+}
+
+
+.habilidade {
+
+    position: absolute;
+
+    top: 200px;
+
+    left: 300px;
+
+
+    background: #222;
+
+    border: 2px solid #888;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    user-select: none;
+
+    cursor: grab;
+
+}
+header {
+
+    height: 60px;
+
+    background: #1b1b1b;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 20px;
+
+}
+
+
+button {
+
+    background: #333;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    cursor:pointer;
+
+}
+
+
+.habilidade{
+    position:absolute;
+
+    width:160px;
+    height:80px;
+
+    box-sizing:border-box;
+
+    background:#222;
+    border:2px solid #888;
+    border-radius:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    z-index:3;
+}
+
+#painel {
+
+    position:fixed;
+
+    right:0;
+
+    top:60px;
+
+    width:300px;
+
+    height:calc(100vh - 60px);
+
+
+    background:#1b1b1b;
+
+    padding:20px;
+
+
+    display:none;
+
+}
+
+
+
+#painel input,
+#painel textarea,
+#painel select {
+
+
+    width:100%;
+
+    margin-bottom:15px;
+
+    padding:8px;
+
+
+    background:#333;
+
+    color:white;
+
+    border:1px solid #666;
+
+}
+
+
+
+#painel textarea {
+
+    height:100px;
+
+}
+#fecharPainel {
+
+    position:absolute;
+
+    right:10px;
+
+    top:10px;
+
+    width:30px;
+
+    height:30px;
+
+    padding:0;
+
+    background:#800;
+
+    border-radius:5px;
+
+}
+#excluir {
+
+    background:#900;
+
+    margin-top:10px;
+
+}
+#linhas{
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:5000px;
+    height:5000px;
+
+    z-index:2;
+
+    pointer-events:none;
+
+}
+
+#viewport {
+
+    position:relative;
+
+    width:100vw;
+    height:calc(100vh - 60px);
+
+    overflow:hidden;
+
+}
+
+
+#grid{
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:5200px;
+    height:5200px;
+
+    background-image:
+    linear-gradient(#2d2d2d 1px, transparent 1px),
+    linear-gradient(90deg,#2d2d2d 1px, transparent 1px);
+
+    background-size:40px 40px;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+#mundo{
+    position:absolute;
+    left:0;
+    top:0;
+
+    width:5200px;
+    height:5200px;
+
+    transform-origin:0 0;
+}
+
+#area{
+    position:absolute;
+    left:0;
+    top:0;
+
+    width:5120px;
+    height:5120px;
+}
